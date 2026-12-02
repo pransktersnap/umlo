@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Umlo — Gizlilik Politikası</title>
+<meta name="description" content="Umlo uygulamasının gizlilik politikası: hangi veriler nerede saklanır, ne toplanmaz.">
+<style>
+  :root{--fg:#1a1a1a;--muted:#5b6673;--bg:#fff;--line:#e2e4e8;--accent:#b8430f}
+  @media (prefers-color-scheme:dark){:root{--fg:#e8e8e8;--muted:#9aa3ad;--bg:#151515;--line:#2a2f36;--accent:#f08a5d}}
+  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;
+       max-width:42rem;margin:0 auto;padding:2.5rem 1.25rem 4rem;color:var(--fg);background:var(--bg)}
+  h1{font-size:1.6rem;margin:0 0 .25rem}
+  .date{color:var(--muted);font-size:.9rem;margin:0 0 2rem}
+  h2{font-size:1.1rem;margin-top:2.2rem}
+  a{color:var(--accent)}
+  .box{border:1px solid var(--line);border-radius:10px;padding:.9rem 1.1rem;margin:1rem 0}
+  .box p{margin:.3rem 0}
+  table{border-collapse:collapse;width:100%;font-size:.95rem}
+  th,td{text-align:left;vertical-align:top;padding:.45rem .5rem;border-bottom:1px solid var(--line)}
+  th{font-weight:600}
+</style>
+</head>
+<body>
+<!--
+  BAKIM NOTU — Google Sign-In üretime çıkmadan ÖNCE bu sayfa güncellenmeli:
+  - "Kısaca" ve "Toplanmayan veriler" bölümleri değişir (e-posta + kullanıcı kimliği toplanacak)
+  - Yeni bölüm: isteğe bağlı hesap — hangi veri (e-posta, Google kimliği, ilerleme kopyası),
+    neden (cihazlar arası senkron), nerede (Cloudflare, sunucu konumu), ne kadar süre
+    (hesap silinene kadar; silme talebinden sonra en geç 30 gün)
+  - Hesap silme: uygulama içi düğme + web formu adresi
+  - Alıcılar: Google (giriş), Cloudflare (barındırma)
+  - "Son güncelleme" tarihi
+-->
+<h1>Gizlilik Politikası</h1>
+<p class="date">Umlo · Son güncelleme: 29 Kasım 2026</p>
+
+<div class="box">
+  <p><strong>Kısaca:</strong> Umlo sizden hiçbir kişisel veri toplamaz.
+  Hesap açmanız gerekmez. Çalışma ilerlemeniz yalnızca telefonunuzda durur;
+  biz göremeyiz. Konuşma alıştırmasında sesiniz bize değil, telefonunuzun
+  kendi konuşma tanıma servisine gider (ayrıntısı aşağıda); bu özelliği
+  kullanmak zorunda değilsiniz.</p>
+</div>
+
+<h2>Sorumlu</h2>
+<p>Yiğit Çetiner (bireysel geliştirici)<br>
+E-posta: <a href="mailto:ygtcetinerde@gmail.com">ygtcetinerde@gmail.com</a></p>
+
+<h2>Telefonunuzda saklananlar</h2>
+<p>Uygulamanın çalışması için şu bilgiler <strong>yalnızca cihazınızda</strong>
+saklanır:</p>
+<table>
+  <tr><th>Ne</th><th>Neden</th></tr>
+  <tr><td>Hangi kartları öğrendiğiniz, hata defteri</td><td>Tekrar sırasını belirlemek</td></tr>
+  <tr><td>Günlük hedef, seri, en yüksek skor</td><td>İlerlemenizi göstermek</td></tr>
+  <tr><td>Seçtiğiniz konular, mod, zorluk, dil</td><td>Uygulamayı bıraktığınız yerden açmak</td></tr>
+  <tr><td>Kazandığınız puan, rozetler, son 60 günün çalışma sayıları</td><td>Seviye, günlük yol ve haftalık özet</td></tr>
+  <tr><td>Kendi eklediğiniz kelime kartları</td><td>Kartlarınızı çalışmanız</td></tr>
+</table>
+<p>Bu bilgiler bize gönderilmez ve sunucumuz yoktur. İçlerinde adınız,
+e-postanız ya da sizi tanımlayan başka bir bilgi bulunmaz.</p>
+
+<h2>Yedekleme</h2>
+<p><strong>iPhone:</strong> iCloud yedeklemesi açıksa iOS, uygulama verilerini
+iCloud hesabınıza yedekler. Bu yedeği Apple tutar, biz erişemeyiz.
+<em>Ayarlar → [adınız] → iCloud</em> bölümünden yönetebilirsiniz.</p>
+<p><strong>Android:</strong></p>
+<p>Telefonunuzda Google yedeklemesi açıksa Android, yukarıdaki ilerleme
+bilgilerini diğer uygulama verilerinizle birlikte Google hesabınıza
+yedekler. Böylece telefon değiştirdiğinizde ilerlemeniz geri gelir. Bu
+yedeği Google tutar, biz erişemeyiz. Android 9 ve sonrasında, ekran
+kilidi tanımlıysa yedek uçtan uca şifrelenir.</p>
+<p>Yedeklemeyi telefonunuzun <em>Ayarlar → Google → Yedekleme</em>
+bölümünden kapatabilir ya da mevcut yedeği silebilirsiniz.</p>
+<p>Uygulamadaki <em>Yedek → Dışa aktar</em> düğmesi ilerlemenizi bir
+dosyaya yazar ve telefonunuzun paylaş menüsünü açar. Dosyanın nereye
+gideceğini (Drive, Dosyalar, e-posta, mesajlaşma uygulaması) siz seçersiniz;
+dosya bize gönderilmez. <em>İçe aktar</em> bu dosyayı yalnız telefonunuzda okur.</p>
+
+<h2>Toplanmayan veriler</h2>
+<p>Ad, e-posta, telefon numarası, konum, kişiler, fotoğraflar, reklam
+kimliği, cihaz kimliği veya kullanım istatistiği toplanmaz. Uygulamada
+reklam, analitik aracı veya üçüncü taraf izleyici yoktur. Uygulamanın
+kendisi hiçbir sunucuya veri göndermez; fontlar ve tüm kartlar uygulamanın
+içindedir. İnternet yalnızca, telefonunuzun ses ve konuşma tanıma servisleri
+gerektirdiğinde o servisler tarafından kullanılır (aşağıya bakın).</p>
+
+<h2>İzinler</h2>
+<table>
+  <tr><th>İzin</th><th>Ne için</th><th>Ne zaman sorulur</th></tr>
+  <tr><td>Mikrofon</td><td>Konuşma alıştırması: söylediğiniz cümlenin anlaşılıp anlaşılmadığını görmek ve isterseniz kendi sesinizi dinlemek</td><td>Konuşma düğmesine ilk dokunduğunuzda. Vermezseniz uygulama mikrofonsuz çalışmaya devam eder.</td></tr>
+  <tr><td>Konuşma tanıma (yalnız iPhone)</td><td>Aynı amaç</td><td>Aynı anda</td></tr>
+  <tr><td>Bildirim</td><td>Tekrar zamanı gelen kelimeler için günlük hatırlatma</td><td>Uygulama içinde „Evet, hatırlat" dediğinizde</td></tr>
+  <tr><td>Arka planda ses (Android: ön plan hizmeti)</td><td>„Dinle" bölümünde ekran kapalıyken okumaya devam etmek; bu sırada bildirim alanında „Durdur" düğmesi görünür</td><td>Sorulmaz; yalnız siz „Dinle"yi başlattığınızda çalışır</td></tr>
+  <tr><td>İnternet (Android)</td><td>Telefonun ses ve konuşma tanıma servisleri için</td><td>Sorulmaz, kurulumda verilir</td></tr>
+</table>
+<p>Kamera, konum, kişiler, fotoğraflar ya da dosyalarınıza erişim
+<strong>istenmez</strong>. Yedek dosyasını içe aktarırken yalnızca sizin
+seçtiğiniz dosya okunur.</p>
+
+<h2>Mikrofon ve konuşma alıştırması</h2>
+<p><strong>Konuşma tanıma.</strong> „Söyle" alıştırmasında 🎤 düğmesine
+dokunduğunuzda uygulama, söylediğinizi yazıya çevirmesi için telefonunuzun
+kendi konuşma tanıma servisini çalıştırır: Android'de çoğunlukla Google'ın
+servisi, iPhone'da Apple'ın servisi. Ses bu servise gider; servis sesi
+işlemek için kendi sunucularına gönderebilir. Uygulama yalnızca servisten
+dönen yazıyı alır, beklenen cümleyle karşılaştırır ve hemen unutur. Yazı da
+ses de bize gönderilmez ve saklanmaz. Servislerin sesi nasıl işlediği
+sağlayıcının (Google / Apple) gizlilik koşullarına bağlıdır.</p>
+<p><strong>Kendini kaydet.</strong> Bu düğmeyle yaptığınız kayıt yalnızca
+telefonun belleğinde tutulur, hiçbir yere gönderilmez ve sıradaki soruya
+geçtiğinizde silinir. Dosya olarak kaydedilmez.</p>
+<p>Mikrofonu hiç kullanmak istemiyorsanız izni vermeyin ya da „Şu an
+konuşamıyorum"a dokunun; uygulamanın geri kalanı aynen çalışır. İzni
+sonradan telefonunuzun ayarlarından geri alabilirsiniz.</p>
+
+<h2>Telaffuz</h2>
+<p>Sesli okuma için telefonunuzdaki metin okuma servisi (Android'de örneğin
+Google Metin Okuma, iPhone'da Apple'ın sesleri) kullanılır. Uygulama bu
+servise yalnızca okunacak kelimeyi ya da cümleyi verir. Bazı yüksek kaliteli
+sesler internet gerektirir; servisin nasıl çalıştığı kendi ayarlarınıza ve
+sağlayıcısının gizlilik koşullarına bağlıdır.</p>
+
+<h2>Bildirimler</h2>
+<p>Hatırlatma bildirimleri telefonunuzda planlanır; bunun için sunucu
+kullanılmaz. Saatini uygulamadaki 🔔 düğmesinden değiştirebilir ya da
+kapatabilirsiniz.</p>
+
+<h2>Verilerinizi silmek</h2>
+<p>Cihazdaki tüm ilerlemeyi silmek için Android'de <em>Ayarlar → Uygulamalar →
+Umlo → Depolama → Verileri temizle</em> yolunu izleyin; iPhone'da ya da
+her iki telefonda uygulamayı kaldırmanız yeterlidir. Google yedeğindeki kopya, yukarıda anlatıldığı gibi
+Google ayarlarınızdan, iCloud yedeğindeki kopya iCloud ayarlarınızdan silinir.</p>
+
+<h2>Haklarınız</h2>
+<p>Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR / DSGVO) ve 6698 sayılı
+KVKK kapsamında verilerinize erişme, düzeltme ve sildirme hakkınız vardır.
+Kişisel veri toplamadığımız için elimizde size ait bir kayıt bulunmaz.
+Sorularınızı yukarıdaki e-posta adresine yazabilirsiniz.</p>
+
+<h2>Çocuklar</h2>
+<p>Uygulama çocuklara yönelik değildir; yetişkin ve genç dil öğrenicileri
+için hazırlanmıştır. Kimseden kişisel veri toplamadığı için çocuklardan
+da toplamaz.</p>
+
+<h2>Değişiklikler</h2>
+<p>İleride isteğe bağlı bir hesap (cihazlar arası senkron) gibi veri
+işleyen bir özellik eklenirse, bu sayfa özellik yayımlanmadan
+<strong>önce</strong> güncellenir ve değişiklik uygulama içinde duyurulur.
+Hesap açmak her zaman isteğe bağlı kalacaktır.</p>
+</body>
+</html>
